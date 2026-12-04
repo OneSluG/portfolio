@@ -1,0 +1,229 @@
+@use "../config" as *;
+
+// ==========================================================================
+// 1. БЛОК: Секция WelcomeОбщего плана (.welcome)
+// ==========================================================================
+
+.welcome {
+  position: relative;
+  background-color: var(--color-white);
+  padding: 100px 0;
+
+  @include tablet {
+    padding: 80px 0;
+  }
+
+  @include mobile {
+    padding: 60px 0;
+  }
+
+  &__container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    // Делим на 2 колонки: под картинки и под текст
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+
+    @include tablet {
+      gap: 40px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr; // На смартфонах в один вертикальный ряд
+      gap: 50px; // Увеличиваем зазор, так как нижняя картинка будет наплывать
+    }
+  }
+
+  // Правая текстовая колонка
+  &__content {
+    display: flex;
+    flex-direction: column;
+
+    @include mobile {
+      align-items: center;
+      text-align: center;
+    }
+  }
+
+  &__subtitle {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #005266; // Ваш темный акцентный сине-зеленый цвет
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  &__title {
+    font-size: 36px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin: 0 0 24px 0;
+    letter-spacing: -0.01em;
+
+    @include tablet {
+      font-size: 30px;
+    }
+
+    @include mobile {
+      font-size: 26px;
+    }
+
+    br {
+      @include mobile {
+        display: none;
+      }
+    }
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
+    margin: 0 0 24px 0;
+  }
+
+  &__highlight {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-dark);
+    margin: 0 0 32px 0;
+
+    strong {
+      font-weight: 700;
+      color: #005266; // Выделяем 20+ лет фирменным цветом
+    }
+  }
+
+  &__phone {
+    margin-bottom: 32px;
+  }
+
+  &__actions {
+    width: 100%;
+
+    @include mobile {
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+
+// ==========================================================================
+// 2. БЛОК: Композиция картинок (.welcome-images)
+// ==========================================================================
+
+.welcome-images {
+  position: relative;
+  width: 100%;
+  display: flex;
+
+  @include mobile {
+    max-width: 480px;
+    margin: 0 auto; // Центрируем группу картинок на мобильных
+  }
+
+  // Обертка большой картинки
+  &__main-box {
+    position: relative;
+    width: 85%; // Оставляем 15% места справа под наплыв маленькой картинки
+    z-index: 1;
+  }
+
+  &__main-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  // Обертка маленькой картинки (тестомес)
+  &__sub-box {
+    position: absolute;
+    bottom: -30px; // Выталкиваем вниз за границы большой картинки
+    right: 0; // Прижимаем к правому краю группы
+    width: 45%; // Пропорциональный размер от всей группы
+    background-color: var(--color-white);
+    padding: 12px; // Белая рамка вокруг картинки
+    border-radius: 6px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); // Мягкая глубокая тень
+    z-index: 2; // Строго НАД большой картинкой
+
+    @include mobile {
+      bottom: -20px;
+      padding: 8px;
+    }
+  }
+
+  &__sub-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+}
+
+// ==========================================================================
+// 3. БЛОК: Виджет телефона (.phone-contact)
+// ==========================================================================
+
+.phone-contact {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  &__icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: #2ecc71;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  &__icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  &__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @include mobile {
+      text-align: left;
+    }
+  }
+
+  &__label {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+  }
+
+  &__link {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-dark);
+    text-decoration: none;
+    transition: color var(--transition-duration) ease;
+
+    @include tablet {
+      font-size: 18px;
+    }
+
+    &:hover {
+      color: #2ecc71; // При наведении номер плавно подсвечивается зеленым
+    }
+  }
+}

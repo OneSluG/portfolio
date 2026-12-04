@@ -1,0 +1,163 @@
+@use "../config" as *;
+
+.subscribe {
+  padding-block: 16px 48px;
+
+  @include mobile {
+    padding-block: 12px 36px;
+  }
+
+  &__box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 64px 72px;
+    background-color: var(--color-dark);
+    color: var(--color-light);
+
+    @include desktop {
+      padding: 52px 48px;
+      gap: 32px;
+    }
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      padding: 44px 32px;
+      gap: 28px;
+    }
+
+    @include mobile-s {
+      padding: 32px 20px;
+      gap: 24px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__title {
+    @include fluid-text(30, 22);
+    margin: 0;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-light);
+  }
+
+  &__text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #b8bec2;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__field-group {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+
+    @include mobile-s {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+
+  &__input {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 50px;
+    padding: 0 18px;
+    font-size: 14px;
+    color: var(--color-dark);
+    background-color: var(--color-light);
+    border: 1px solid var(--color-light);
+    border-radius: 0;
+    outline: none;
+    transition: border-color var(--transition-duration) ease;
+
+    &::placeholder {
+      color: #8c9398;
+    }
+
+    &:focus {
+      border-color: var(--color-accent);
+    }
+  }
+
+  &__btn {
+    @include reset-button;
+    @include flex-center;
+    flex-shrink: 0;
+    height: 50px;
+    padding: 0 28px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-light);
+    background-color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+    transition:
+      background-color var(--transition-duration) ease,
+      border-color var(--transition-duration) ease;
+
+    @include hover {
+      background-color: #5d9bb6;
+      border-color: #5d9bb6;
+    }
+
+    @include mobile-s {
+      width: 100%;
+    }
+  }
+
+  &__consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #9ea5aa;
+  }
+
+  &__checkbox {
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    margin-top: 2px;
+    accent-color: var(--color-accent);
+  }
+
+  &__consent-link {
+    color: var(--color-light);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    transition: color var(--transition-duration) ease;
+
+    @include hover {
+      color: var(--color-accent);
+    }
+  }
+
+  &__status {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-accent);
+
+    &[hidden] {
+      display: none;
+    }
+  }
+}

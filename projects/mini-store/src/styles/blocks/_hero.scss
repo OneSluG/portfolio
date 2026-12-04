@@ -1,0 +1,187 @@
+@use "../config" as *;
+
+.hero {
+  position: relative;
+  background-color: var(--color-bg-hero);
+  overflow: hidden;
+
+  &__slider {
+    position: relative;
+  }
+
+  &__slide {
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  &__container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 32px;
+    min-height: 600px;
+
+    @include tablet {
+      min-height: 500px;
+      gap: 24px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      min-height: auto;
+      padding-top: 48px;
+      padding-bottom: 0;
+      text-align: center;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+    padding-block: 48px;
+
+    @include mobile {
+      align-items: center;
+      gap: 24px;
+      padding-block: 0;
+    }
+  }
+
+  &__title {
+    @include fluid-text(76, 36);
+    margin: 0;
+    font-weight: 300;
+    line-height: 1.12;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--color-dark);
+    max-width: 13ch;
+
+    @include mobile {
+      max-width: 100%;
+    }
+  }
+
+  &__media {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    align-self: stretch;
+
+    @include mobile {
+      max-width: 340px;
+      margin-inline: auto;
+    }
+
+    @include mobile-s {
+      max-width: 280px;
+    }
+  }
+
+  &__image {
+    width: auto;
+    max-height: 600px;
+    object-fit: contain;
+
+    @include tablet {
+      max-height: 480px;
+    }
+
+    @include mobile {
+      max-height: 360px;
+    }
+  }
+
+  &__arrow {
+    @include reset-button;
+    @include flex-center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 64px;
+    height: 64px;
+    color: #cbd3d8;
+    transition: color var(--transition-duration) ease;
+
+    --icon-size: 56px;
+
+    @include hover {
+      color: var(--color-accent);
+    }
+
+    &--prev {
+      left: 32px;
+
+      @include desktop {
+        left: 12px;
+      }
+    }
+
+    &--next {
+      right: 32px;
+
+      @include desktop {
+        right: 12px;
+      }
+    }
+
+    @include tablet {
+      width: 44px;
+      height: 44px;
+      --icon-size: 36px;
+    }
+
+    @include mobile {
+      top: auto;
+      bottom: 20px;
+      transform: none;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      color: var(--color-dark);
+      --icon-size: 22px;
+
+      &--prev {
+        left: 16px;
+      }
+
+      &--next {
+        right: 16px;
+      }
+    }
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 40px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-light);
+  background-color: var(--color-dark);
+  border: 1px solid var(--color-dark);
+  transition:
+    background-color var(--transition-duration) ease,
+    border-color var(--transition-duration) ease,
+    color var(--transition-duration) ease;
+
+  @include hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-light);
+  }
+
+  @include mobile-s {
+    padding: 14px 28px;
+    font-size: 13px;
+  }
+}

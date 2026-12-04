@@ -1,0 +1,116 @@
+@use "../config" as *;
+
+.promo-banner {
+  position: relative;
+  background-color: var(--color-bg-hero);
+  overflow: hidden;
+
+  &__container {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 32px;
+    min-height: 520px;
+
+    @include tablet {
+      min-height: 440px;
+      gap: 24px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      min-height: auto;
+      padding-top: 56px;
+      padding-bottom: 0;
+      text-align: center;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: 48px;
+
+    @include mobile {
+      align-items: center;
+      padding-block: 0;
+    }
+  }
+
+  &__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 14px;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-dark);
+
+    &::before {
+      content: "";
+      display: block;
+      width: 36px;
+      height: 1px;
+      background-color: var(--color-dark);
+    }
+
+    @include mobile-s {
+      font-size: 14px;
+      gap: 12px;
+
+      &::before {
+        width: 24px;
+      }
+    }
+  }
+
+  &__title {
+    @include fluid-text(68, 34);
+    margin: 0 0 36px;
+    font-weight: 300;
+    line-height: 1.12;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--color-dark);
+
+    @include mobile {
+      margin-bottom: 28px;
+    }
+  }
+
+  &__media {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    align-self: stretch;
+
+    @include mobile {
+      justify-content: center;
+      max-width: 360px;
+      margin-inline: auto;
+    }
+
+    @include mobile-s {
+      max-width: 290px;
+    }
+  }
+
+  &__image {
+    width: auto;
+    max-height: 520px;
+    object-fit: contain;
+    object-position: bottom right;
+
+    @include tablet {
+      max-height: 430px;
+    }
+
+    @include mobile {
+      max-height: 340px;
+      object-position: bottom center;
+    }
+  }
+}

@@ -1,0 +1,21 @@
+:root {
+  --container-width: 1280px;
+  --container-padding-x: 10px;
+  --container-max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+
+  --font-family-base: "DM Sans", sans-serif;
+
+  --color-dark: #000000;
+  --color-light: #ffffff;
+
+  --transition-duration: 0.2s;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-accent: #015266;
+  --color-accent-alt: #00667f;
+  --color-accent-dark: #003542;
+  --color-accent-light: #c2f1fd;
+  --color-light-gray: #f6f6f6;
+  --color-gray: #999999;
+}

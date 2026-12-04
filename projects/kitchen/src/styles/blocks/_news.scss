@@ -1,0 +1,142 @@
+@use "../config" as *;
+
+// ==========================================================================
+// 1. БЛОК: Секция Новости общего плана (.news)
+// ==========================================================================
+
+.news {
+  position: relative;
+  background-color: var(--color-white); // Чистый белый фон секции
+  padding: 100px 0;
+
+  @include tablet {
+    padding: 80px 0;
+  }
+
+  @include mobile {
+    padding: 60px 0;
+  }
+
+  &__container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  // Центральная шапка секции
+  &__header {
+    text-align: center;
+    margin-bottom: 56px;
+
+    @include mobile {
+      margin-bottom: 36px;
+    }
+  }
+
+  &__subtitle {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-gray); // Или ваш var(--color-muted)
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin: 0;
+    letter-spacing: -0.01em;
+
+    @include tablet {
+      font-size: 30px;
+    }
+
+    @include mobile {
+      font-size: 26px;
+    }
+  }
+
+  // Контейнер списка
+  &__list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+// ==========================================================================
+// 2. БЛОК: Элемент Новостной строки (.news-item)
+// ==========================================================================
+
+.news-item {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-decoration: none;
+  color: var(--color-dark);
+  padding: 32px 0;
+  // Создаем тонкую разделительную линию сверху каждой строки
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  transition: background-color var(--transition-duration) ease;
+
+  // Для самой последней строчки добавляем линию еще и снизу, чтобы закрыть сетку
+  &:last-child {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  @include mobile {
+    padding: 24px 0;
+  }
+
+  // Верхний ряд: дата слева, год справа
+  &__meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  &__date,
+  &__year {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-dark);
+    letter-spacing: 0.02em;
+  }
+
+  // Главный заголовок статьи
+  &__title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0;
+    max-width: 90%; // Оставляем небольшой запас справа
+    transition:
+      color var(--transition-duration) ease,
+      transform var(--transition-duration) ease;
+
+    @include tablet {
+      font-size: 20px;
+      max-width: 100%;
+    }
+
+    @include mobile {
+      font-size: 18px;
+    }
+  }
+
+  // Инкапсулированный премиальный эффект наведения из вашего конфигурационного миксина hover
+  @include hover {
+    .news-item__title {
+      color: var(--color-accent); // Текст ссылки плавно окрашивается в ваш акцентный цвет
+      transform: translateX(8px); // Заголовок изящно сдвигается вправо на 8px
+    }
+  }
+}

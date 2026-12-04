@@ -1,0 +1,149 @@
+@use "../config" as *;
+
+.partners {
+  position: relative;
+  background-color: var(--color-white); // Чистый белый фон секции
+
+  // Компенсируем -110px наплыва карточек из секции hero + добавляем 80px воздуха
+  padding: 190px 0 100px 0;
+
+  @include tablet {
+    // На планшетах карточки hero встали в 2 ряда (наплыв -230px)
+    padding: 310px 0 80px 0;
+  }
+
+  @include mobile {
+    // На мобильных наплыв карточек равен -460px
+    padding: 540px 0 60px 0;
+  }
+
+  // Главный Grid-контейнер
+  &__container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    // Включаем сетку из 2-х равных колонок
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px; // Пространство между левой и правой колонками
+    align-items: start; // Выравниваем контент по верхней линии
+
+    @include tablet {
+      gap: 40px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr; // На смартфонах колонки встают в один ряд
+      gap: 30px;
+    }
+  }
+
+  // --- ЛЕВАЯ КОЛОНКА ---
+  &__image-box {
+    width: 100%;
+
+    @include mobile {
+      max-width: 500px;
+      margin: 0 auto; // Центрируем фото шефа на мобилках
+    }
+  }
+
+  &__chef-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px; // Легкое скругление углов фотографии
+  }
+
+  // --- ПРАВАЯ КОЛОНКА ---
+  &__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__subtitle {
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--color-gray); // Или ваш цвет --color-muted
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__title {
+    font-size: 36px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin: 0 0 24px 0;
+    letter-spacing: -0.01em;
+
+    @include tablet {
+      font-size: 30px;
+    }
+
+    @include mobile {
+      font-size: 26px;
+      text-align: center;
+    }
+
+    br {
+      @include mobile {
+        display: none; // Убираем жесткие переносы строк на смартфонах
+      }
+    }
+  }
+
+  // Интерактивное слово-ссылка "partners" внутри заголовка
+  &__title-link {
+    color: var(--color-accent); // Тексту задается ваш фирменный сине-зеленый/красный цвет
+    text-decoration: underline;
+    text-underline-offset: 4px; // Отступ линии подчеркивания от букв
+
+    @include hover {
+      opacity: 0.8; // Легкое затухание при наведении
+    }
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
+    margin: 0 0 40px 0;
+
+    @include mobile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    br {
+      @include mobile {
+        display: none;
+      }
+    }
+  }
+
+  &__gallery {
+    width: 100%;
+    margin-top: auto; // Прижмет картинку к самому низу правой колонки
+
+    @include mobile {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+  }
+
+  &__gallery-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+}

@@ -1,0 +1,18 @@
+:root {
+  --container-width: 1280px;
+  --container-padding-x: 35px;
+  --container-max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+  --font-family-base: "Jost", "Lato", sans-serif;
+  --color-dark: #272727;
+  --color-dark-pure: #000000;
+  --color-light: #ffffff;
+  --color-bg-hero: #edf1f3;
+  --color-accent: #72aec8;
+  --color-gray: #717171;
+  --color-border: #e5e5e5;
+  --transition-duration: 0.25s;
+
+  @media (max-width: 767px) {
+    --container-padding-x: 16px;
+  }
+}

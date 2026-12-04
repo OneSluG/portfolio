@@ -1,0 +1,217 @@
+@use "../config" as *;
+
+// ==========================================================================
+// 1. БЛОК: Секция FAQ (.faq)
+// ==========================================================================
+
+.faq {
+  position: relative;
+  background-color: var(--color-white); // Чистый белый фон для всей секции
+  padding: 100px 0;
+
+  @include tablet {
+    padding: 80px 0;
+  }
+
+  @include mobile {
+    padding: 60px 0;
+  }
+
+  &__container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    // Две колонки: под описание и под аккордеон
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px 60px;
+    align-items: start;
+    width: 100%;
+
+    @include tablet {
+      gap: 40px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr; // Перестраиваем в одну колонку на смартфонах
+      gap: 32px;
+    }
+  }
+
+  // Левая информационная колонка
+  &__info {
+    display: flex;
+    flex-direction: column;
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__subtitle {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(0, 53, 66, 0.6); // Приглушенный темно-бирюзовый цвет текста
+    margin-bottom: 12px;
+    letter-spacing: 0.02em;
+  }
+
+  &__title {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin: 0 0 24px 0;
+    letter-spacing: -0.01em;
+
+    @include tablet {
+      font-size: 30px;
+    }
+
+    @include mobile {
+      font-size: 26px;
+    }
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
+    margin: 0;
+  }
+
+  // Правая колонка с аккордеоном
+  &__accordion {
+    width: 100%;
+  }
+
+  // Нижний блок подписи под сеткой
+  &__footer {
+    grid-column: 1 / -1; // Растягиваем блок на всю ширину Grid-сетки
+    text-align: center;
+    margin-top: 20px;
+
+    @include mobile {
+      margin-top: 8px;
+    }
+  }
+
+  &__footer-text {
+    font-size: 16px;
+    color: var(--color-dark);
+    margin: 0;
+  }
+
+  &__footer-link {
+    color: var(--color-accent); // Темно-бирюзовый акцент для ссылок в футере
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    @include hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+// ==========================================================================
+// 2. БЛОК: Элементы Аккордеона (.accordion)
+// ==========================================================================
+
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  // Разрешаем браузеру плавно анимировать высоту от 0 до auto
+  interpolate-size: allow-keywords;
+
+  &__item {
+    width: 100%;
+    background-color: var(--color-accent-alt);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: background-color var(--transition-duration) ease;
+
+    // Стили для выпадающего контейнера <details>
+    &::details-content {
+      display: block;
+      height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition:
+        height 0.35s ease,
+        opacity 0.35s ease,
+        content-visibility 0.35s ease allow-discrete;
+    }
+
+    // Состояние открытой плашки
+    &[open] {
+      background-color: var(--color-accent-light);
+
+      &::details-content {
+        height: auto;
+        opacity: 1;
+      }
+
+      .accordion__trigger {
+        background-color: var(--color-accent-alt);
+      }
+
+      .accordion__question {
+        color: var(--color-white);
+      }
+
+      .accordion__arrow {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  &__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 24px;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  &__question {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--color-white);
+    transition: color var(--transition-duration) ease;
+  }
+
+  &__arrow {
+    color: var(--color-white);
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    flex-shrink: 0;
+    transition: transform var(--transition-duration) ease;
+  }
+
+  &__content {
+    // Убираем отсюда padding, чтобы высота корректно сжималась до 0px
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--color-accent-light);
+  }
+
+  &__text {
+    // Переносим отступы внутрь текстового абзаца
+    padding: 24px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-dark);
+    margin: 0;
+  }
+}
