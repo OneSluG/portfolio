@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OneSluG | Верстка сайтов</title>
-    <!-- Подключаем современный шрифт из Google Fonts -->
+    <!-- Подключаем шрифт из Google Fonts -->
     <link rel="preconnect" href="https://googleapis.com" />
     <link rel="preconnect" href="https://gstatic.com" crossorigin />
     <link rel="icon" type="image/x-icon" href="/portfolio/favicon.ico" />
@@ -171,6 +171,24 @@
           <!-- Карточка 5: -->
           <article class="project-card">
             <!-- Оборачиваем всю область картинки в ссылку <a> -->
+            <a href="/portfolio/projects/mini-store/index.html" class="project-card__image-wrapper">
+              <img src="/img/mockup-mini-store.webp" class="project-card__img" alt="mini-store" />
+              <div class="project-card__overlay">
+                <span class="project-card__link-text">Перейти на сайт →</span>
+              </div>
+            </a>
+
+            <!-- Контентная часть -->
+            <div class="project-card__content">
+              <h3 class="project-card__title">Mini-Store</h3>
+              <p class="project-card__text">MiniStore — интернет-магазин электроники и гаджетов Адаптивная многостраничная вёрстка (MPA) по БЭМ на Vite и модульном SCSS с нативным JS-интерактивом: слайдеры, модальное окно поиска, валидация форм и SVG-спрайт. Поддержка интеграции в WordPress</p>
+              <a href="/portfolio/projects/mini-store/index.html" class="project-card__btn">Смотреть проект</a>
+            </div>
+          </article>
+
+          <!-- Карточка 6: -->
+          <article class="project-card">
+            <!-- Оборачиваем всю область картинки в ссылку <a> -->
             <a href="/portfolio/projects/positivus/index.html" class="project-card__image-wrapper">
               <img src="/portfolio/img/mockup-positivus.webp" class="project-card__img" alt="Positivus" />
               <div class="project-card__overlay">
@@ -186,7 +204,7 @@
             </div>
           </article>
 
-          <!-- Карточка 6: -->
+          <!-- Карточка 7: -->
           <article class="project-card">
             <!-- Оборачиваем всю область картинки в ссылку <a> -->
             <a href="/portfolio/projects/veloshop/index.html" class="project-card__image-wrapper">
@@ -204,7 +222,7 @@
             </div>
           </article>
 
-          <!-- Карточка 7: Заглушка для будущего проекта -->
+          <!-- Карточка 8: Заглушка для будущего проекта -->
           <article class="project-card project-card--incoming">
             <div class="project-card__incoming-visual">
               <div class="project-card__incoming-icon">
@@ -288,7 +306,5 @@
         <p class="footer__copy">© 2026 OneSluG. Создано с помощью Vite & GitHub Pages.</p>
       </div>
     </footer>
-
-    <!-- Подключаем главный JS файл для сборки Vite -->
   </body>
 </html>
