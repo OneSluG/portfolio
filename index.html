@@ -3,21 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>OneSluG | Верстка сайтов</title>
+    <title>OneSluG | Вёрстка и разработка сайтов</title>
+    <meta name="description" content="Разработка быстрых и адаптивных сайтов под ключ: лендинги, корпоративные сайты и интернет-магазины. Вёрстка по Figma, JavaScript и интеграция с WordPress." />
     <!-- Подключаем шрифт из Google Fonts -->
-    <link rel="preconnect" href="https://googleapis.com" />
-    <link rel="preconnect" href="https://gstatic.com" crossorigin />
-    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
-    <script type="module" crossorigin src="./assets/js/index-BS_32LzM.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/css/index-BKbdm7Fy.css">
+    <!-- <link rel="preload" href="./src/assets/fonts/wix-madefor-display-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./src/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin /> -->
+    <link rel="icon" type="image/svg+xml" href="/portfolio/logo-icon.svg" />
+    <!-- <link rel="icon" type="image/x-icon" href="/favicon.ico" /> -->
+    <script type="module" crossorigin src="/portfolio/assets/js/index-z9WLUQMZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/css/index-DZ-3TSfK.css">
   </head>
   <body>
     <!-- Шапка сайта -->
     <header class="header">
       <div class="container header__wrapper">
         <div class="header__logo">
-          <img src="./img/Logo.svg" class="logo-img logo-img--dark" alt="OneSluG .dev" loading="lazy" />
-          <img src="./img/Logo-white.svg" class="logo-img logo-img--light" alt="OneSluG .dev" loading="lazy" />
+          <a href="/" class="logo" aria-label="OneSluG WebDesign — на главную">
+            <img src="/portfolio/img/logo-light.svg" alt="" class="logo-img logo-img--light" aria-hidden="true" />
+            <img src="/portfolio/img/logo-dark.svg" alt="" class="logo-img logo-img--dark" aria-hidden="true" />
+          </a>
         </div>
         <p class="subtitle">Фронтенд-разработчик & Специалист по вёрстке</p>
 
@@ -90,89 +94,31 @@
 
     <!-- Сетка с проектами -->
     <main class="portfolio">
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__title">Разработка быстрых и адаптивных сайтов под ключ для вашего бизнеса</h1>
+          <p class="hero__desc">Создаю лендинги, корпоративные сайты и интернет-магазины, которые одинаково удобно работают на смартфонах и ПК, быстро загружаются и легко редактируются в удобной админке WordPress.</p>
+          <div class="hero__bottom">
+            <ul class="hero__tags">
+              <li class="hero__tag">Идеально на любых смартфонах</li>
+              <li class="hero__tag">Высокая скорость загрузки</li>
+              <li class="hero__tag">Удобная админка WordPress</li>
+              <li class="hero__tag">Запуск в короткий срок</li>
+            </ul>
+            <a href="#contacts" class="hero__btn">Обсудить проект →</a>
+          </div>
+        </div>
+      </section>
+
       <div class="container">
         <h2 class="section-title">Мои работы</h2>
 
         <div class="projects-grid">
-          <!-- Карточка 1: -->
-          <article class="project-card">
-            <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/kroppfitness/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-kropp.webp" class="project-card__img" alt="Кропп Фитнес" />
-              <div class="project-card__overlay">
-                <span class="project-card__link-text">Перейти на сайт →</span>
-              </div>
-            </a>
-
-            <!-- Контентная часть -->
-            <div class="project-card__content">
-              <h3 class="project-card__title">KroppFitness</h3>
-              <p class="project-card__text">KroppFitness — «Адаптивный лендинг фитнес-клуба: быстрая загрузка, кастомные формы записи и расписание, корректная работа на любых смартфонах».</p>
-              <a href="/projects/kroppfitness/index.html" class="project-card__btn">Смотреть проект</a>
-            </div>
-          </article>
-
-          <!-- Карточка 2: -->
-          <article class="project-card">
-            <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/cyberpunk/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-cyberpunk.webp" class="project-card__img" alt="Cyberpunk" />
-              <div class="project-card__overlay">
-                <span class="project-card__link-text">Перейти на сайт →</span>
-              </div>
-            </a>
-
-            <!-- Контентная часть -->
-            <div class="project-card__content">
-              <h3 class="project-card__title">Cyberpunk</h3>
-              <p class="project-card__text">Cyberpunk — «Промо-лендинг с акцентом на визуал, галереи и быстрый отклик интерфейса».</p>
-              <a href="/projects/cyberpunk/index.html" class="project-card__btn">Смотреть проект</a>
-            </div>
-          </article>
-
-          <!-- Карточка 3: -->
-          <article class="project-card">
-            <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/kitchen/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-kitchen.webp" class="project-card__img" alt="Kitchen" />
-              <div class="project-card__overlay">
-                <span class="project-card__link-text">Перейти на сайт →</span>
-              </div>
-            </a>
-
-            <!-- Контентная часть -->
-            <div class="project-card__content">
-              <h3 class="project-card__title">Kitchen</h3>
-              <p class="project-card__text">Kitchen — «Корпоративный сайт B2B-компании по оснащению кухонь: удобная структура каталога/услуг и формы захвата заявок, с последующей посадкой на WordPress».</p>
-              <a href="/projects/kitchen/index.html" class="project-card__btn">Смотреть проект</a>
-            </div>
-          </article>
-
-          <!-- Карточка 4: -->
-          <article class="project-card">
-            <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/therapist/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-therapist.webp" class="project-card__img" alt="Kitchen" />
-              <div class="project-card__overlay">
-                <span class="project-card__link-text">Перейти на сайт →</span>
-              </div>
-            </a>
-
-            <!-- Контентная часть -->
-            <div class="project-card__content">
-              <h3 class="project-card__title">Therapist</h3>
-              <p class="project-card__text">
-                MindCare Clinic — сайт клиники психологической и психиатрической помощи Адаптивный лендинг медицинского центра с онлайн-записью на приём и слайдером отзывов. Реализован на модульном SCSS (БЭМ), нативном ES6+ с оптимизацией графики и поддержкой интеграции в WordPress.
-              </p>
-              <a href="/projects/therapist/index.html" class="project-card__btn">Смотреть проект</a>
-            </div>
-          </article>
-
           <!-- Карточка 5: -->
           <article class="project-card">
             <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/mini-store/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-mini-store.webp" class="project-card__img" alt="mini-store" />
+            <a href="/portfolio/projects/mini-store/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-mini-store.webp" class="project-card__img" alt="mini-store" />
               <div class="project-card__overlay">
                 <span class="project-card__link-text">Перейти на сайт →</span>
               </div>
@@ -181,16 +127,70 @@
             <!-- Контентная часть -->
             <div class="project-card__content">
               <h3 class="project-card__title">Mini-Store</h3>
-              <p class="project-card__text">MiniStore — интернет-магазин электроники и гаджетов Адаптивная многостраничная вёрстка (MPA) по БЭМ на Vite и модульном SCSS с нативным JS-интерактивом: слайдеры, модальное окно поиска, валидация форм и SVG-спрайт. Поддержка интеграции в WordPress</p>
-              <a href="/projects/mini-store/index.html" class="project-card__btn">Смотреть проект</a>
+              <p class="project-card__text">Интернет-магазин электроники и гаджетов. Адаптивная многостраничная вёрстка на Vite, SCSS и JavaScript с поиском, слайдерами, валидацией форм и поддержкой интеграции в WordPress.</p>
+              <a href="/portfolio/projects/mini-store/index.html" class="project-card__btn">Смотреть проект</a>
+            </div>
+          </article>
+
+          <!-- Карточка 2: -->
+          <article class="project-card">
+            <!-- Оборачиваем всю область картинки в ссылку <a> -->
+            <a href="/portfolio/projects/cyberpunk/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-cyberpunk.webp" class="project-card__img" alt="Cyberpunk" />
+              <div class="project-card__overlay">
+                <span class="project-card__link-text">Перейти на сайт →</span>
+              </div>
+            </a>
+
+            <!-- Контентная часть -->
+            <div class="project-card__content">
+              <h3 class="project-card__title">Cyberpunk</h3>
+              <p class="project-card__text">Промо-лендинг с акцентом на визуал, галереи и быстрый отклик интерфейса.</p>
+              <a href="/portfolio/projects/cyberpunk/index.html" class="project-card__btn">Смотреть проект</a>
+            </div>
+          </article>
+
+          <!-- Карточка 3: -->
+          <article class="project-card">
+            <!-- Оборачиваем всю область картинки в ссылку <a> -->
+            <a href="/portfolio/projects/kitchen/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-kitchen.webp" class="project-card__img" alt="Kitchen" />
+              <div class="project-card__overlay">
+                <span class="project-card__link-text">Перейти на сайт →</span>
+              </div>
+            </a>
+
+            <!-- Контентная часть -->
+            <div class="project-card__content">
+              <h3 class="project-card__title">Kitchen</h3>
+              <p class="project-card__text">Корпоративный сайт B2B-компании по оснащению кухонь: удобная структура каталога/услуг и формы захвата заявок, с последующей посадкой на WordPress.</p>
+              <a href="/portfolio/projects/kitchen/index.html" class="project-card__btn">Смотреть проект</a>
+            </div>
+          </article>
+
+          <!-- Карточка 4: -->
+          <article class="project-card">
+            <!-- Оборачиваем всю область картинки в ссылку <a> -->
+            <a href="/portfolio/projects/therapist/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-therapist.webp" class="project-card__img" alt="therapist" />
+              <div class="project-card__overlay">
+                <span class="project-card__link-text">Перейти на сайт →</span>
+              </div>
+            </a>
+
+            <!-- Контентная часть -->
+            <div class="project-card__content">
+              <h3 class="project-card__title">Therapist</h3>
+              <p class="project-card__text">Сайт клиники психологической и психиатрической помощи. Адаптивный лендинг с онлайн-записью, слайдером отзывов и поддержкой интеграции в WordPress.</p>
+              <a href="/portfolio/projects/therapist/index.html" class="project-card__btn">Смотреть проект</a>
             </div>
           </article>
 
           <!-- Карточка 6: -->
           <article class="project-card">
             <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/positivus/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-positivus.webp" class="project-card__img" alt="Positivus" />
+            <a href="/portfolio/projects/positivus/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-positivus.webp" class="project-card__img" alt="Positivus" />
               <div class="project-card__overlay">
                 <span class="project-card__link-text">Перейти на сайт →</span>
               </div>
@@ -199,16 +199,34 @@
             <!-- Контентная часть -->
             <div class="project-card__content">
               <h3 class="project-card__title">Positivus</h3>
-              <p class="project-card__text">Positivus — «Сайт digital-агентства: чистая модульная сетка, интерактивные блоки и анимации без потери скорости загрузки».</p>
-              <a href="/projects/positivus/index.html" class="project-card__btn">Смотреть проект</a>
+              <p class="project-card__text">Сайт digital-агентства: чистая модульная сетка, интерактивные блоки и анимации без потери скорости загрузки.</p>
+              <a href="/portfolio/projects/positivus/index.html" class="project-card__btn">Смотреть проект</a>
+            </div>
+          </article>
+
+          <!-- Карточка 1: -->
+          <article class="project-card">
+            <!-- Оборачиваем всю область картинки в ссылку <a> -->
+            <a href="/portfolio/projects/kroppfitness/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-kropp.webp" class="project-card__img" alt="Кропп Фитнес" />
+              <div class="project-card__overlay">
+                <span class="project-card__link-text">Перейти на сайт →</span>
+              </div>
+            </a>
+
+            <!-- Контентная часть -->
+            <div class="project-card__content">
+              <h3 class="project-card__title">KroppFitness</h3>
+              <p class="project-card__text">Адаптивный лендинг фитнес-клуба: быстрая загрузка, кастомные формы записи и расписание, корректная работа на любых смартфонах.</p>
+              <a href="/portfolio/projects/kroppfitness/index.html" class="project-card__btn">Смотреть проект</a>
             </div>
           </article>
 
           <!-- Карточка 7: -->
           <article class="project-card">
             <!-- Оборачиваем всю область картинки в ссылку <a> -->
-            <a href="/projects/veloshop/index.html" class="project-card__image-wrapper">
-              <img src="./img/mockup-veloshop.webp" class="project-card__img" alt="VeloShop" />
+            <a href="/portfolio/projects/veloshop/index.html" class="project-card__image-wrapper">
+              <img src="/portfolio/img/mockup-veloshop.webp" class="project-card__img" alt="VeloShop" />
               <div class="project-card__overlay">
                 <span class="project-card__link-text">Перейти на сайт →</span>
               </div>
@@ -217,8 +235,8 @@
             <!-- Контентная часть -->
             <div class="project-card__content">
               <h3 class="project-card__title">VeloShop</h3>
-              <p class="project-card__text">VeloShop — «Интернет-магазин велосипедов: карточки товаров, фильтрация/навигация и адаптивный интерфейс для покупок с телефона».</p>
-              <a href="/projects/veloshop/index.html" class="project-card__btn">Смотреть проект</a>
+              <p class="project-card__text">Интернет-магазин велосипедов: карточки товаров, фильтрация/навигация и адаптивный интерфейс для покупок с телефона.</p>
+              <a href="/portfolio/projects/veloshop/index.html" class="project-card__btn">Смотреть проект</a>
             </div>
           </article>
 
@@ -250,7 +268,7 @@
     </main>
 
     <!-- Подвал -->
-    <footer class="footer">
+    <footer class="footer" id="contacts">
       <div class="container footer__wrapper">
         <div class="footer__cta">
           <p class="footer__title">Чем я помогу вашему бизнесу</p>
