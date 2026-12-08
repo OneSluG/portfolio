@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">OneSluG</title>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="#1976B9"/>
+  <rect x="48" y="54" width="160" height="148" rx="25" fill="none" stroke="#FFFFFF" stroke-width="15"/>
+  <circle cx="78" cy="79" r="5.5" fill="#FFFFFF"/>
+  <circle cx="98" cy="79" r="5.5" fill="#FFFFFF"/>
+  <circle cx="118" cy="79" r="5.5" fill="#FFFFFF"/>
+  <path d="M174 101 H111 C96 101 87 111 87 124 C87 137 96 146 111 146 H145 C157 146 164 153 164 164 C164 175 156 182 144 182 H87" fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

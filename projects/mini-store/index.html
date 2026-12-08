@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniStore — Ваши товары великолепны</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <script type="module" crossorigin src="./assets/js/scripts-C0Nsu84_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/css/scripts-Hh7CiAzE.css" />
+  </head>
+  <body>
+    <header class="header" data-header>
+      <div class="header__container container">
+        <a class="header__logo logo" href="./index.html" aria-label="MiniStore — На главную">
+          <span class="logo__text">
+            Mini
+            <span class="logo__text--thin">Store</span>
+            <span class="logo__dot">.</span>
+          </span>
+        </a>
+
+        <div class="header__menu" data-mobile-menu>
+          <nav class="header__nav" aria-label="Основная навигация">
+            <ul class="header__nav-list">
+              <li class="header__nav-item">
+                <a class="header__nav-link is-active" href="./index.html">Главная</a>
+              </li>
+              <li class="header__nav-item header__nav-item--dropdown" data-dropdown>
+                <button class="header__nav-link header__dropdown-toggle" type="button" aria-expanded="false" data-dropdown-btn>
+                  <span>Страницы</span>
+                  <svg class="icon header__dropdown-icon" aria-hidden="true">
+                    <use href="#icon-chevron-down"></use>
+                  </svg>
+                </button>
+                <ul class="header__dropdown-menu">
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="#shop">Каталог</a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="#cart">Корзина</a>
+                  </li>
+                  <li class="header__dropdown-item">
+                    <a class="header__dropdown-link" href="#checkout">Оформление заказа</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="header__nav-item">
+                <a class="header__nav-link" href="#about">О нас</a>
+              </li>
+              <li class="header__nav-item">
+                <a class="header__nav-link" href="#blogs">Блог</a>
+              </li>
+              <li class="header__nav-item">
+                <a class="header__nav-link" href="#contact">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="header__actions">
+          <button class="header__action-btn" type="button" aria-label="Поиск" data-search-open>
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-search"></use>
+            </svg>
+          </button>
+          <a class="header__action-btn" href="#account" aria-label="Личный кабинет">
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-user"></use>
+            </svg>
+          </a>
+          <a class="header__action-btn header__cart" href="#cart" aria-label="Корзина покупок">
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-cart"></use>
+            </svg>
+            <span class="header__cart-count">(0)</span>
+          </a>
+          <button class="header__burger visible-mobile" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Популярные товары">
+        <div class="hero__slider" data-hero-slider>
+          <div class="hero__slides">
+            <article class="hero__slide is-active" data-hero-slide>
+              <div class="hero__container container">
+                <div class="hero__content">
+                  <h1 class="hero__title">Технологии, которые вас удивят.</h1>
+                  <a class="hero__btn btn" href="#shop">В каталог</a>
+                </div>
+                <div class="hero__media">
+                  <img class="hero__image" src="./assets/img/hero-watch-Bx1nJwiU.png" alt="Смарт-часы с чёрным ремешком" width="540" height="640" fetchpriority="high" />
+                </div>
+              </div>
+            </article>
+
+            <article class="hero__slide" data-hero-slide hidden>
+              <div class="hero__container container">
+                <div class="hero__content">
+                  <h2 class="hero__title">Ваши товары великолепны.</h2>
+                  <a class="hero__btn btn" href="#shop">В каталог</a>
+                </div>
+                <div class="hero__media">
+                  <img class="hero__image" src="./assets/img/hero-watch-Bx1nJwiU.png" alt="Коллекция смарт-часов" width="540" height="640" loading="lazy" />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button class="hero__arrow hero__arrow--prev" type="button" aria-label="Предыдущий слайд" data-hero-prev>
+            <svg class="icon hero__arrow-icon" aria-hidden="true">
+              <use href="#icon-arrow-left"></use>
+            </svg>
+          </button>
+
+          <button class="hero__arrow hero__arrow--next" type="button" aria-label="Следующий слайд" data-hero-next>
+            <svg class="icon hero__arrow-icon" aria-hidden="true">
+              <use href="#icon-arrow-right"></use>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="features" aria-label="Наши преимущества">
+        <div class="features__container container">
+          <ul class="features__list">
+            <li class="features__item">
+              <div class="features__icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-delivery"></use>
+                </svg>
+              </div>
+              <div class="features__body">
+                <h3 class="features__title">Бесплатная доставка</h3>
+                <p class="features__text">Быстро и бережно доставим ваш заказ до двери в любой регион.</p>
+              </div>
+            </li>
+            <li class="features__item">
+              <div class="features__icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-quality"></use>
+                </svg>
+              </div>
+              <div class="features__body">
+                <h3 class="features__title">Гарантия качества</h3>
+                <p class="features__text">Только оригинальная техника с официальной гарантией производителя.</p>
+              </div>
+            </li>
+            <li class="features__item">
+              <div class="features__icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-offer"></use>
+                </svg>
+              </div>
+              <div class="features__body">
+                <h3 class="features__title">Ежедневные акции</h3>
+                <p class="features__text">Специальные предложения, бонусы и скидки на популярные гаджеты.</p>
+              </div>
+            </li>
+            <li class="features__item">
+              <div class="features__icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-shield"></use>
+                </svg>
+              </div>
+              <div class="features__body">
+                <h3 class="features__title">100% безопасная оплата</h3>
+                <p class="features__text">Защищённые онлайн-платежи и удобные способы расчёта при получении.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="products-section" id="shop" aria-labelledby="phones-heading" data-product-slider>
+        <div class="products-section__container container">
+          <header class="products-section__header">
+            <h2 class="products-section__title" id="phones-heading">Смартфоны</h2>
+            <a class="products-section__link" href="#shop-phones">Перейти в каталог</a>
+          </header>
+
+          <div class="products-section__track" data-product-track>
+            <div class="products-section__grid is-active" data-product-page>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/phone-1-CMvJQaEs.jpg" alt="iPhone 10" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-iphone-10">iPhone 10</a>
+                  </h3>
+                  <span class="product-card__price">79 990 ₽</span>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/phone-2-BGlb9KdJ.jpg" alt="iPhone 11" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-iphone-11">iPhone 11</a>
+                  </h3>
+                  <span class="product-card__price">89 990 ₽</span>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/phone-3-DvZSXAY8.jpg" alt="iPhone 8" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-iphone-8">iPhone 8</a>
+                  </h3>
+                  <span class="product-card__price">64 990 ₽</span>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/phone-4-BJ2TKYV1.jpg" alt="iPhone 13" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-iphone-13">iPhone 13</a>
+                  </h3>
+                  <span class="product-card__price">119 990 ₽</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="products-section__pagination" role="tablist" aria-label="Страницы товаров">
+            <button class="products-section__dot is-active" type="button" aria-label="Страница 1" aria-selected="true" data-slider-dot="0"></button>
+            <button class="products-section__dot" type="button" aria-label="Страница 2" aria-selected="false" data-slider-dot="1"></button>
+            <button class="products-section__dot" type="button" aria-label="Страница 3" aria-selected="false" data-slider-dot="2"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="products-section products-section--watches" aria-labelledby="watches-heading" data-product-slider>
+        <div class="products-section__container container">
+          <header class="products-section__header">
+            <h2 class="products-section__title" id="watches-heading">Смарт-часы</h2>
+            <a class="products-section__link" href="#shop-watches">Перейти в каталог</a>
+          </header>
+
+          <div class="products-section__track" data-product-track>
+            <div class="products-section__grid is-active" data-product-page>
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/watch-1-4HDn9J_-.jpg" alt="Розовые смарт-часы" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-pink-watch">Розовые часы</a>
+                  </h3>
+                  <span class="product-card__price">69 990 ₽</span>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/watch-2-CFpgf61-.jpg" alt="Спортивные смарт-часы" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-heavy-watch">Спортивные часы</a>
+                  </h3>
+                  <span class="product-card__price">54 990 ₽</span>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/watch-3-BAFjuC4e.jpg" alt="Смарт-часы с перфорацией" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-spotted-watch">Перфорированные часы</a>
+                  </h3>
+                  <span class="product-card__price">59 990 ₽</span>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-card__media">
+                  <img class="product-card__image" src="./assets/img/watch-4-C_5T_Q3Y.jpg" alt="Чёрные смарт-часы" width="300" height="380" loading="lazy" />
+                  <button class="product-card__cart-btn btn" type="button" data-add-to-cart>
+                    <span>В корзину</span>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-cart"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="product-card__info">
+                  <h3 class="product-card__title">
+                    <a class="product-card__title-link" href="#product-black-watch">Чёрные часы</a>
+                  </h3>
+                  <span class="product-card__price">51 990 ₽</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="products-section__pagination" role="tablist" aria-label="Страницы товаров">
+            <button class="products-section__dot is-active" type="button" aria-label="Страница 1" aria-selected="true" data-slider-dot="0"></button>
+            <button class="products-section__dot" type="button" aria-label="Страница 2" aria-selected="false" data-slider-dot="1"></button>
+            <button class="products-section__dot" type="button" aria-label="Страница 3" aria-selected="false" data-slider-dot="2"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo-banner" aria-labelledby="promo-sale-heading">
+        <div class="promo-banner__container container">
+          <div class="promo-banner__content">
+            <p class="promo-banner__eyebrow">Скидка 10%</p>
+            <h2 class="promo-banner__title" id="promo-sale-heading">Новогодняя распродажа</h2>
+            <a class="promo-banner__btn btn" href="#shop-sale">К распродаже</a>
+          </div>
+          <div class="promo-banner__media">
+            <img class="promo-banner__image" src="./assets/img/sale-iphone-DMFjQ_P9.png" alt="Смартфон iPhone Pro на фирменной чёрной коробке" width="620" height="540" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="blog-posts" id="blogs" aria-labelledby="blog-posts-heading">
+        <div class="blog-posts__container container">
+          <header class="blog-posts__header">
+            <h2 class="blog-posts__title" id="blog-posts-heading">Последние статьи</h2>
+            <a class="blog-posts__link" href="#all-blogs">Читать блог</a>
+          </header>
+
+          <div class="blog-posts__grid">
+            <article class="post-card">
+              <a class="post-card__media" href="#post-1">
+                <img class="post-card__image" src="./assets/img/post-1-DpvO3RB_.jpg" alt="Белая игровая приставка с геймпадом" width="410" height="280" loading="lazy" />
+              </a>
+              <div class="post-card__meta">
+                <time class="post-card__date" datetime="2026-02-22">22 фев 2026</time>
+                <span class="post-card__sep">-</span>
+                <a class="post-card__category" href="#category-gadgets">Гаджеты</a>
+              </div>
+              <h3 class="post-card__title">
+                <a class="post-card__title-link" href="#post-1">Лучшие крутые гаджеты этого года</a>
+              </h3>
+            </article>
+
+            <article class="post-card">
+              <a class="post-card__media" href="#post-2">
+                <img class="post-card__image" src="./assets/img/post-2-BxN4Tnhs.jpg" alt="Беспроводные наушники в чёрном зарядном кейсе" width="410" height="280" loading="lazy" />
+              </a>
+              <div class="post-card__meta">
+                <time class="post-card__date" datetime="2026-02-22">22 фев 2026</time>
+                <span class="post-card__sep">-</span>
+                <a class="post-card__category" href="#category-tech">Технологии</a>
+              </div>
+              <h3 class="post-card__title">
+                <a class="post-card__title-link" href="#post-2">Технологические лайфхаки, о которых вы не знали</a>
+              </h3>
+            </article>
+
+            <article class="post-card">
+              <a class="post-card__media" href="#post-3">
+                <img class="post-card__image" src="./assets/img/post-3-RBfvxlOu.jpg" alt="Винтажный двухобъективный фотоаппарат" width="410" height="280" loading="lazy" />
+              </a>
+              <div class="post-card__meta">
+                <time class="post-card__date" datetime="2026-02-22">22 фев 2026</time>
+                <span class="post-card__sep">-</span>
+                <a class="post-card__category" href="#category-camera">Камеры</a>
+              </div>
+              <h3 class="post-card__title">
+                <a class="post-card__title-link" href="#post-3">Топ-10 самых компактных камер в мире</a>
+              </h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" aria-label="Отзывы покупателей" data-testimonials-slider>
+        <div class="testimonials__container container">
+          <div class="testimonials__icon" aria-hidden="true">
+            <svg class="icon">
+              <use href="#icon-quote"></use>
+            </svg>
+          </div>
+
+          <div class="testimonials__slider">
+            <div class="testimonials__slides">
+              <article class="testimonials__slide is-active" data-testimonial-slide>
+                <blockquote class="testimonials__quote">«Заказывала здесь смарт-часы и беспроводные наушники — доставили уже на следующий день. Отличное качество сборки, оригинальная упаковка и очень вежливая поддержка.»</blockquote>
+                <div class="testimonials__rating" aria-label="Оценка 5 из 5">
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                </div>
+                <cite class="testimonials__author">Анна Смирнова</cite>
+              </article>
+
+              <article class="testimonials__slide" data-testimonial-slide hidden>
+                <blockquote class="testimonials__quote">«Покупал iPhone в подарок по новогодней акции. Всё пришло вовремя, официальная гарантия проверилась на сайте без проблем. Однозначно рекомендую магазин!»</blockquote>
+                <div class="testimonials__rating" aria-label="Оценка 5 из 5">
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                  <svg class="icon testimonials__star" aria-hidden="true"><use href="#icon-star"></use></svg>
+                </div>
+                <cite class="testimonials__author">Дмитрий Волков</cite>
+              </article>
+            </div>
+
+            <button class="testimonials__arrow testimonials__arrow--prev" type="button" aria-label="Предыдущий отзыв" data-testimonial-prev>
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-arrow-left"></use>
+              </svg>
+            </button>
+
+            <button class="testimonials__arrow testimonials__arrow--next" type="button" aria-label="Следующий отзыв" data-testimonial-next>
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-arrow-right"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscribe" aria-labelledby="subscribe-heading">
+        <div class="subscribe__container container">
+          <div class="subscribe__box">
+            <div class="subscribe__content">
+              <h2 class="subscribe__title" id="subscribe-heading">Подпишитесь на рассылку</h2>
+              <p class="subscribe__text">Получайте свежие новости, обзоры новинок и закрытые скидки прямо на почту.</p>
+            </div>
+
+            <form class="subscribe__form" action="#" method="post" data-subscribe-form>
+              <div class="visually-hidden" aria-hidden="true">
+                <label for="subscribe-website">Ваш сайт</label>
+                <input id="subscribe-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="subscribe__field-group">
+                <label class="visually-hidden" for="subscribe-email">Ваш email</label>
+                <input class="subscribe__input" id="subscribe-email" type="email" name="email" placeholder="Введите ваш email" maxlength="120" required />
+                <button class="subscribe__btn" type="submit">Подписаться</button>
+              </div>
+
+              <label class="subscribe__consent">
+                <input class="subscribe__checkbox" type="checkbox" name="privacy_consent" required />
+                <span class="subscribe__consent-text">
+                  Я согласен на обработку персональных данных и принимаю
+                  <a class="subscribe__consent-link" href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Политику конфиденциальности</a>
+                </span>
+              </label>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="insta-shop" aria-labelledby="insta-shop-heading">
+        <div class="insta-shop__container container">
+          <h2 class="insta-shop__title" id="insta-shop-heading">Покупайте из нашей ленты</h2>
+
+          <ul class="insta-shop__grid">
+            <li class="insta-shop__item">
+              <a class="insta-shop__link" href="#insta-1" aria-label="Посмотреть товар на фото 1">
+                <img class="insta-shop__image" src="./assets/img/insta-1-BIqrU6NE.jpg" alt="Смартфон iPhone и беспроводные наушники на светлом фоне" width="240" height="240" loading="lazy" />
+                <span class="insta-shop__overlay" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="#icon-instagram"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="insta-shop__item">
+              <a class="insta-shop__link" href="#insta-2" aria-label="Посмотреть товар на фото 2">
+                <img class="insta-shop__image" src="./assets/img/insta-2-By1apJF0.jpg" alt="Смарт-часы с чёрным ремешком" width="240" height="240" loading="lazy" />
+                <span class="insta-shop__overlay" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="#icon-instagram"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="insta-shop__item">
+              <a class="insta-shop__link" href="#insta-3" aria-label="Посмотреть товар на фото 3">
+                <img class="insta-shop__image" src="./assets/img/insta-3-WjwfSj1k.jpg" alt="Смартфон iPhone Pro на чёрной коробке" width="240" height="240" loading="lazy" />
+                <span class="insta-shop__overlay" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="#icon-instagram"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="insta-shop__item">
+              <a class="insta-shop__link" href="#insta-4" aria-label="Посмотреть товар на фото 4">
+                <img class="insta-shop__image" src="./assets/img/insta-4-Bv4juCwQ.jpg" alt="Беспроводные наушники в чёрном кейсе" width="240" height="240" loading="lazy" />
+                <span class="insta-shop__overlay" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="#icon-instagram"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="insta-shop__item">
+              <a class="insta-shop__link" href="#insta-5" aria-label="Посмотреть товар на фото 5">
+                <img class="insta-shop__image" src="./assets/img/insta-5-B9uL4ZDu.jpg" alt="Винтажный компактный фотоаппарат" width="240" height="240" loading="lazy" />
+                <span class="insta-shop__overlay" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="#icon-instagram"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer__top">
+        <div class="footer__container container">
+          <div class="footer__grid">
+            <div class="footer__col footer__col--brand">
+              <a class="footer__logo logo" href="./index.html" aria-label="MiniStore — На главную">
+                <span class="logo__text">
+                  Mini
+                  <span class="logo__text--thin">Store</span>
+                  <span class="logo__dot">.</span>
+                </span>
+              </a>
+              <p class="footer__desc">Официальный интернет-магазин современной электроники, смартфонов и умных гаджетов с быстрой доставкой и гарантией качества.</p>
+              <ul class="footer__socials" aria-label="Мы в социальных сетях">
+                <li class="footer__social-item">
+                  <a class="footer__social-link is-active" href="#facebook" aria-label="Facebook">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="footer__social-item">
+                  <a class="footer__social-link" href="#instagram" aria-label="Instagram">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="footer__social-item">
+                  <a class="footer__social-link" href="#twitter" aria-label="Twitter">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="footer__social-item">
+                  <a class="footer__social-link" href="#linkedin" aria-label="LinkedIn">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="footer__social-item">
+                  <a class="footer__social-link" href="#youtube" aria-label="YouTube">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#icon-youtube"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3 class="footer__title">Быстрые ссылки</h3>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a class="footer__link is-active" href="./index.html">Главная</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#about">О нас</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#shop">Каталог</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#blogs">Блог</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#contact">Контакты</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3 class="footer__title">Помощь и информация</h3>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a class="footer__link" href="#track-order">Отследить заказ</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#returns">Условия возврата</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#shipping">Доставка и оплата</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="./privacy-policy.html">Политика конфиденциальности</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#faqs">Частые вопросы</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3 class="footer__title">Контакты</h3>
+              <div class="footer__contacts">
+                <p class="footer__contact-block">
+                  <span>Есть вопросы или предложения?</span>
+                  <a class="footer__contact-link" href="mailto:yourinfo@gmail.com">yourinfo@gmail.com</a>
+                </p>
+                <p class="footer__contact-block">
+                  <span>Нужна помощь с выбором? Позвоните нам:</span>
+                  <a class="footer__contact-link" href="tel:+78001112233">+7 (800) 111-22-33</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__container container">
+          <div class="footer__bottom-inner">
+            <div class="footer__meta-groups">
+              <div class="footer__meta-group">
+                <span class="footer__meta-label">Доставка:</span>
+                <div class="footer__badges">
+                  <span class="footer__badge">DHL</span>
+                  <span class="footer__badge">СДЭК</span>
+                </div>
+              </div>
+              <div class="footer__meta-group">
+                <span class="footer__meta-label">Способы оплаты:</span>
+                <div class="footer__badges">
+                  <span class="footer__badge footer__badge--card">VISA</span>
+                  <span class="footer__badge footer__badge--card">MasterCard</span>
+                  <span class="footer__badge footer__badge--card">МИР</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="footer__copyright">&copy; 2026 MiniStore. Все права защищены.</p>
+            <p class="footer__dev">
+              Разработка сайта -
+              <a href="https://oneslug.github.io/portfolio/" target="_blank">OneSluG</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden data-search-modal>
+      <div class="search-modal__backdrop" data-search-close></div>
+
+      <div class="search-modal__dialog">
+        <button class="search-modal__close" type="button" aria-label="Закрыть поиск" data-search-close>
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-close"></use>
+          </svg>
+        </button>
+
+        <div class="search-modal__content container">
+          <h2 class="visually-hidden" id="search-modal-title">Поиск по каталогу</h2>
+
+          <form class="search-modal__form" action="#search" method="get" role="search">
+            <label class="visually-hidden" for="modal-search-input">Введите запрос</label>
+            <input class="search-modal__input" id="modal-search-input" type="search" name="q" placeholder="Введите название товара..." autocomplete="off" maxlength="100" required data-search-input />
+            <button class="search-modal__submit" type="submit" aria-label="Найти">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-search"></use>
+              </svg>
+            </button>
+          </form>
+
+          <div class="search-modal__tags">
+            <span class="search-modal__tags-label">Популярные запросы:</span>
+            <ul class="search-modal__tags-list">
+              <li class="search-modal__tags-item">
+                <a class="search-modal__tag" href="#shop-phones">Смартфоны</a>
+              </li>
+              <li class="search-modal__tags-item">
+                <a class="search-modal__tag" href="#shop-watches">Смарт-часы</a>
+              </li>
+              <li class="search-modal__tags-item">
+                <a class="search-modal__tag" href="#product-iphone-13">iPhone 13</a>
+              </li>
+              <li class="search-modal__tags-item">
+                <a class="search-modal__tag" href="#category-gadgets">Наушники</a>
+              </li>
+              <li class="search-modal__tags-item">
+                <a class="search-modal__tag" href="#category-camera">Камеры</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
