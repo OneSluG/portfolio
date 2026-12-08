@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+  <title id="title">OneSluG WebDesign</title>
+  <desc id="desc">OneSluG WebDesign logo with a blue browser-inspired OS monogram.</desc>
+  
+  <g>
+    <path d="M150 30 H54 C27 30 10 47 10 74 V156 C10 183 27 200 54 200 H91
+             L111 180 H55 C40 180 30 170 30 155 V75 C30 60 40 50 55 50 H148
+             C163 50 173 60 173 75 V112 L193 132 V74 C193 47 176 30 150 30 Z"
+          fill="#2796D2"/>
+    <circle cx="126" cy="50" r="5.5" fill="#FFFFFF"/>
+    <circle cx="145" cy="50" r="5.5" fill="#FFFFFF"/>
+    <circle cx="164" cy="50" r="5.5" fill="#FFFFFF"/>
+    <path d="M145 78 H82 C65 78 54 89 54 104 C54 119 65 130 82 130 H120
+             C129 130 134 135 134 143 C134 151 129 156 120 156 H78
+             L58 176 H121 C140 176 153 163 153 143 C153 123 140 110 120 110
+             H82 C74 110 70 107 70 100 C70 93 74 90 82 90 H165 Z"
+          fill="#FFFFFF"/>
+  </g>
+
+  <text x="225" y="126" fill="#FFFFFF" font-family="Inter, Manrope, Arial, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">OneSluG</text>
+  <text x="228" y="174" fill="#2796D2" font-family="Inter, Manrope, Arial, sans-serif" font-size="38" font-weight="650" letter-spacing="-0.8">WebDesign</text>
+</svg>
